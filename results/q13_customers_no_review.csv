@@ -1,0 +1,758 @@
+customer_unique_id,customer_city,customer_state,total_orders
+2ca8ef8560c5cd0f9ddb65d1b1b51380,recife,PE,2
+367f4686d7112d69feed92b02a1775ed,lages,SC,2
+3db6e5afa8e8178a29afc729855315e2,rio de janeiro,RJ,2
+79f227df52caf2b68d36e990ff3fc652,vassouras,RJ,2
+b525fc8cce07342fb00ab3b2667c8eb9,pains,MG,2
+b59e4bb4efe81ba0f7d30cff6734f9a2,aracruz,ES,2
+bd8ee6a65c4d647953792da821444580,sao paulo,SP,2
+c55821f6a2a59a93d4cde13a2ec14661,alto boa vista,MT,2
+cb4f48aa5b4657435b012a65f2a122eb,santa barbara,MG,2
+e2226f481eef03f2876d1a27f0f4b1b0,santos,SP,2
+e8bab621313ad2a3c0ce8e3a023ff9bb,campinas,SP,2
+001ae44fa04911a9e9577356dce6c63c,sao caetano do sul,SP,1
+00bee19e1199bc5cede1c674177b9e22,goiania,GO,1
+00fb9cc86736fe3782dbc828a2eea4a6,guaruja,SP,1
+025cf7c2f32536f0be1ab412bb6602d2,cocal do sul,SC,1
+02a2a0a9627a062602de754d75038ce4,guarulhos,SP,1
+030fde5155e0240c5d3c55206fdadd6e,cuiaba,MT,1
+0311af7210c394f67fdca2a473045be7,sao paulo,SP,1
+040e07d6f99f0d6bee3d272db7dd77ff,sao paulo,SP,1
+042b009cdd1ef1d0e9b74e35691cad8d,guarulhos,SP,1
+049ac10f22b18d0a463429e2dfbbb353,sao paulo,SP,1
+05530f12381a5556c040029ac0036a18,pirassununga,SP,1
+05950dd13be9313da9752082073de48d,duque de caxias,RJ,1
+05bce6290ac80965d9f8b1028106c9fa,rio brilhante,MS,1
+05f6f08be56b85f76d8227a3a1e3e3ee,sao paulo,SP,1
+0637b8b30ad31760ec80e9338b17fee8,rio de janeiro,RJ,1
+0714bb0eb4c336a6e5b3d962e9d03b42,nova iguacu,RJ,1
+07319d7b7677470c57d132ed034858ec,campinas,SP,1
+0874cecfab8aecc80ae065af07035e5b,rio de janeiro,RJ,1
+0880a12c3591cb1e3f6f23567adae7c1,parauapebas,PA,1
+091467fbc7af4ea51638267a0b3c267b,sao jose,SC,1
+0946262550402fc07495e24ad9f252f2,sao paulo,SP,1
+09746c224fd3209b3277079eda8e3683,saquarema,RJ,1
+09b496dcae2c6c126812d20369b44bf8,rio de janeiro,RJ,1
+09fe8ab1462ab9578e8b5ca1bcf63947,rio de janeiro,RJ,1
+0a5dadb73145d29f42f703c97c377ae8,praia grande,SP,1
+0ac28c9c6dcaf364e10e383c6894dea2,sao paulo,SP,1
+0b10c1c24ada0c4b1e879dd8d6db02fd,ourinhos,SP,1
+0b1a91341f7c5576a9264f9888ef0e63,rio de janeiro,RJ,1
+0beec065ce2d16d3a8dbb22b87cf4c43,rio de janeiro,RJ,1
+0c184b7e23f30243d8957a97ce6af3f8,curitiba,PR,1
+0c6ea2a59dd585779e9b25d3df3ed41b,rio de janeiro,RJ,1
+0cfe42acc51af3f1b24268032e51bc56,benevides,PA,1
+0d02e6c851d33fd72f26b4c9bd433627,uberlandia,MG,1
+0d4ee85e3254ce40ca2d06465048f943,salvador,BA,1
+0d5cc93aefe2e66255f969fdd179c8b5,nova lima,MG,1
+0dbc9ca0fb07d71b7414129833887901,porto alegre,RS,1
+0df819a6668caa4c8f1ecb03f1e868a6,cabo frio,RJ,1
+0e886f63fb3e1d3a7c0a56bbab8724c7,vila velha,ES,1
+0ebdade922de78914026071bb11c001a,praia grande,SP,1
+0efe8edcbf297127eb1a192bb91895c7,ribeirao das neves,MG,1
+0ff3f5bb38b0513fc6e34b3f41a45b1a,vila velha,ES,1
+0ffe40d453ce7778e1e64de91f280d97,salvador,BA,1
+103872c9789ad09742c6f03c1498b433,parnamirim,RN,1
+1073528f48c54d7e185df57a6ee88448,estancia,SE,1
+109c7f4218856d932b95015a6cfecf57,sao paulo,SP,1
+10d5890ed5e7ec78a7db23b5ac579b17,sao leopoldo,RS,1
+10ff81967c0b118cb0dce61eb430df72,volta grande,MG,1
+11d952f7b426226c968e95da4f99783d,vila velha,ES,1
+1219f6438c5658e2fafbcd96daab40f5,nova iguacu,RJ,1
+124621ab7971ddd927e021028e8f2ad1,pinhais,PR,1
+12b520f789d8500b12b821dbba81a5c3,recife,PE,1
+1379aec5b0053aee83a5322092c413be,colatina,ES,1
+137e5dd66aec8daf7fe5a023bc274c44,cordeiro,RJ,1
+13a3742f6e3430a2c403ea9b301270d1,sao paulo,SP,1
+13c5b9a714192b1f388722f8d994e6d0,salvador,BA,1
+142c276eb948e03f3755b804bcf11109,sao joao del rei,MG,1
+142dc6250eac579893595d9889411834,itapecerica da serra,SP,1
+144b5c6dd260fe9984a0963614b81f0b,montenegro,RS,1
+14729d0075dbb492556a4758f2bc6b63,sao ludgero,SC,1
+147375750bdc81b55b75dc08daf84c8a,caruaru,PE,1
+14ff354fb345f1801c04a61e7a357675,sao paulo,SP,1
+15aa251aeeec331d7ee4e1851397e8f5,sao paulo,SP,1
+160180e0644285400315b519a21f0e47,sao paulo,SP,1
+16e2ade8df2aaf83e526438a7f41ea1e,salvador,BA,1
+17c3b3d0c7f01992acf6daf427c0978e,ribeirao preto,SP,1
+18073c73168b57515a82664fc75581ed,sao paulo,SP,1
+198dc221b76657718f8c38d49daa83c9,ribeirao preto,SP,1
+19ac3243237669fe72ced41961b8066f,cornelio procopio,PR,1
+1a7c8e4256964e8dda2cc7753278c5ac,sao jose dos pinhais,PR,1
+1a940ff1478eb0d0029d60d6700ee986,passos maia,SC,1
+1a9851ca5dfae3edb306fc0b94c08fcf,serra,ES,1
+1b34cbc989f331282378969b472d3588,ribeirao preto,SP,1
+1b77043d0d00564da870f4a61b484289,aracruz,ES,1
+1b97712774ab5a249ad8561a37df77f5,volta redonda,RJ,1
+1c04229d4141bf598978110a0e30b61b,rio de janeiro,RJ,1
+1d03378e83cea900bb78ae88c12243d8,cabreuva,SP,1
+1d2a101331395a03389fd1adc8f15fa1,brasilia,DF,1
+1d532194f005426adcdf6d969640d56e,conselheiro pena,MG,1
+1dc4098ed98bcde138a11830f63de633,curitiba,PR,1
+1dcd5cc732b10dae1cc0b43998610955,angra dos reis,RJ,1
+1f26d46c30c7f3d52ca405738e5323b8,jau,SP,1
+1f3d63280f3cdf6f36abafcef82479ae,campo grande,MS,1
+1f8b0205c817601be34a7fceb7228dec,cuiaba,MT,1
+1f9756abd497b76eeccb492bfe91df35,teresina,PI,1
+1f9aa6c9eeaa21fe0759d5dddff6c48d,ribeirao preto,SP,1
+211973429b3ca75e0d50d81334502de4,sao paulo,SP,1
+212b7cfb2631b23e85a4645a7cba1733,itajai,SC,1
+215e0a9044344dca7820b462c60bd206,ribeirao preto,SP,1
+2161c4d70fe7fd3b7150ad4dcea41c93,cacapava,SP,1
+21a5804a0e4279d2953a2f0067637905,trairi,CE,1
+21b318668bb97ce15c5bb21e0275060f,volta redonda,RJ,1
+21e0532ee2e78478432ee1fb06ae3d15,cianorte,PR,1
+220eab5a5583419cbe92c023d67eb382,itaquaquecetuba,SP,1
+22b12c9c5bc6ba994b2423d87d3bb88a,vila velha,ES,1
+22e3532b0ba6ea86eeb245602282ffa1,porto alegre,RS,1
+235df302a6d07f872d149533ada95da8,suzano,SP,1
+242cfcd883c1b54592f9f3b9c31cc53a,santos,SP,1
+248763bf9c33b44a51980279dcd20656,santos,SP,1
+248b4ff560c0d08b8b1bdbe0d1cf038f,goiania,GO,1
+25520577f57aa8deaff5d61a05f26865,guarulhos,SP,1
+2571f41727577645737ff6b834e9043b,belo horizonte,MG,1
+2699b77563fd2f76debf0cf2111d5c2d,sarandi,PR,1
+26cf7ebdf7d1db7f8428cb66f933e2bd,sabara,MG,1
+26d56e2bb6e04f6178fe73493986dff5,rio de janeiro,RJ,1
+274982276baf60dd351fd21c02101477,itamaraju,BA,1
+279dc0c3918ad6762510fe987e572388,sao paulo,SP,1
+279ebb89974a93cfde9466d115f24ae5,niteroi,RJ,1
+288254968adcad9d4a646319b2737a7e,juina,MT,1
+2903f4f951e72848363b7f271bed8cf0,sao paulo,SP,1
+291384255a1ee845c40f5b555a7d99ab,rio de janeiro,RJ,1
+291c0ff050cf97149f73b6d78705b090,belo horizonte,MG,1
+2932503b2dc34e90ae48e3f63424c4b2,guaratingueta,SP,1
+298015aa1d73599b01d9c872b9b6bc1d,pelotas,RS,1
+2990f218665832600f7180650703052d,rio de janeiro,RJ,1
+29e193653eb2ef45eb844b811fa9ae76,assis,SP,1
+2a7afe87962d34ed975f90f50eb1da13,petropolis,RJ,1
+2ab86468156082e06168e255e42df321,florianopolis,SC,1
+2b3c8edb70d2a928165d853add3ee4b3,sao paulo,SP,1
+2ba89e7eff6bfee5d2e755671c26ce3d,rio de janeiro,RJ,1
+2bace073165bdc6166c6932ea26bdf14,vila velha,ES,1
+2ccc5d0620e07e3b54b83848c31a08fa,vila velha,ES,1
+2d263f9fadc3b4e4e25d65ac93dcc6e3,timbo,SC,1
+2d2f7d6477a42e44e8f888b5dfabfbf4,belo horizonte,MG,1
+2d6e75f5a4a33d3a936f1ea68ac9bf01,natal,RN,1
+2e015e68fbfa36910263df5384e8e45c,brasilia,DF,1
+2e40ccac66c1ee178735409e006d17ec,sao paulo,SP,1
+2e458ddbf7592548d408bf51ba12d0c3,itajai,SC,1
+2e9cdecaa137e8ba2084bbde28c85105,rio de janeiro,RJ,1
+2ec53a1b618762c17d71cba7442ad27e,sorocaba,SP,1
+2eed4cdaa84db90a0c5e7ba71573ae00,taubate,SP,1
+2f2c5d1fdc5db8d9302cec6fd6dad0ad,rio novo do sul,ES,1
+2f3aabaf3f5d1e8a6c49ac2fdee3cf3e,guarulhos,SP,1
+2f7853759e65f9ee58e4fad9d5dc6b67,curitiba,PR,1
+304d32ab2f15a2ddc763e5eb70c268aa,araxa,MG,1
+30656f1a6f4ef8d3286f02090232d105,rio de janeiro,RJ,1
+308ca2d98630aac1d7fb9b1951cc63d5,rio de janeiro,RJ,1
+30de122d775af047eb43340af4ba6159,sao paulo,SP,1
+31338345a9cbb90d4692d1141353313d,campinas,SP,1
+31d332d20895c5c0baefe55207a0fead,ubatuba,SP,1
+3234baaf437303924d9d41f3f53ba1ef,sao paulo,SP,1
+32f6a2f1bdab32a00739ef00c46cf4d4,porto alegre,RS,1
+32fbaed1f1cb1cd07942291adf731ede,fortaleza,CE,1
+34043e956b859978f7b8c3aefae878c2,mogi das cruzes,SP,1
+344b644d9fd344490c599727371dc99c,jaboticabal,SP,1
+34565823cdd9cf8ee5a56ecc8d7b1cc5,santo andre,SP,1
+3509f35790035e4d9c9ce55ad28fbba7,sao paulo,SP,1
+35389b797b4050a150a371bfc675dd83,fortaleza,CE,1
+359328b5ede8c2758bc8f1740565dda3,sao paulo,SP,1
+369cf098450e6de108ffa64f68b713a1,capanema,PA,1
+3702a031c0facbc9afe8ae0c7b7f52bf,brasilia,DF,1
+3718a7c8a2de77a7913e0e52193ad6eb,indaiatuba,SP,1
+372f4d64dacadbf63821f503090ff4de,sao paulo,SP,1
+377860a7242c2e503c926b76ab6e0a65,porto velho,RO,1
+37e5868f809fe493cedc716bec6e4e71,fartura,SP,1
+37fa04dee8fc86136fce03f87a6e8879,italva,RJ,1
+381a3e3bda7b6f4c7c5908e2b385cd48,guarulhos,SP,1
+38649961e8883b5ec49739d582e47384,sao paulo,SP,1
+38c695d078e66c63ff39ab0c5f566322,sao vicente,SP,1
+38e5d10b2cb0da6ff0642b40ff4b2996,marica,RJ,1
+396e4ae308d488f746265c8d28eb0270,foz do iguacu,PR,1
+39ce02a045b8e7b0329984df3109957b,sao paulo,SP,1
+3a00b1dfb1dbb5f7eb5cbede869b5846,colinas,RS,1
+3a032ac4dfa4bcadd2ebce388d2d3979,sao paulo,SP,1
+3a54210c5b36993ea99843080fb82540,campinas,SP,1
+3a62a4803c77457a96c996a9db36a662,varre-sai,RJ,1
+3adc7b3ea7954aebd5c4fabb0fe735fe,sao paulo,SP,1
+3b5c0c0557b26f17f063c7ac8c3f8c3c,cascavel,PR,1
+3c60dedc37d37c2d666ce99122711581,cubatao,SP,1
+3ca07c6e870a7bb6862781cf7af72138,sao paulo,SP,1
+3ca3af5f66c7a304b1830e4e33bc7243,gouveia,MG,1
+3cb7cb6096fea95c2bd5fadb04a6084f,belo horizonte,MG,1
+3cd4207d6ce944798257ac5953640a40,niteroi,RJ,1
+3cf3b7cbb693ee1c1646eafdf1e7fafa,duque de caxias,RJ,1
+3d080e991fcfaba6f10d9f7718c4732a,campinas,SP,1
+3d7374e69df52d243adcddbbd1fc6cf3,rio de janeiro,RJ,1
+3db8d7bf0403ab19834e3690691af4ad,caruaru,PE,1
+3dbeb69914c13ee89785281a876f5924,rio de janeiro,RJ,1
+3de8d57dc110ecf3f7c2478627819138,volta redonda,RJ,1
+3e51b3fc42a755c58c4960c76b73850c,sao paulo,SP,1
+3ebb2a0fd558dba46f61dbaa6ecbda79,osasco,SP,1
+3ebd2e5f948dbd9d5165184b5ca781b2,mesquita,RJ,1
+3eec5203b4af0fbcf6cac3498538cb86,brasilia,DF,1
+3f1ae9854823f7c0a8027bd994b2ce64,uba,MG,1
+3f3ce271b7f095df5029946f9f8edc13,santana de parnaiba,SP,1
+3f913149a9967e7dbb5e2b9ad307d718,rio de janeiro,RJ,1
+3fcf8b3ed9dcbce128bcbdb66c122225,belem,PA,1
+3fd04a79bdf442099c2a9556daad3735,santos,SP,1
+403da270f61ac988b1ab9c5daaa4612c,sao paulo,SP,1
+4046cc9e4828038b58ee191e1f713466,sao paulo,SP,1
+40610ee696b6cef76765f5dba81cca16,santana de parnaiba,SP,1
+40a0d0ab497152d487c6f59a27830c98,juiz de fora,MG,1
+418104937eb08a32d45ed65eb6ff56bf,sao caetano do sul,SP,1
+41c7ed8947f417e87623c940b227ab46,nova odessa,SP,1
+420c4554d7c1260a97fd104f863a616d,santos,SP,1
+4248ee9138556ad23a815616dde92b40,manaus,AM,1
+4281abcc0b76d02e8589776ce62ac0f2,osasco,SP,1
+429fbf4ee20691b0ae84c84c3ebc6897,cotia,SP,1
+437a4a92d85f036aa87f87dfc0255793,macae,RJ,1
+439624e26bc73309799fd718773bdb8a,rio de janeiro,RJ,1
+43e626e91409ae19ce7726fe7597681e,nilopolis,RJ,1
+44a54d4f93db984a4977dddf28224d82,sao paulo,SP,1
+45044049e27a8660cef7b3914c0c5675,itaborai,RJ,1
+45789f1b6b6f306de2bd23a22810edc9,itajai,SC,1
+459bef486812aa25204be022145caa62,vitoria,ES,1
+45b1173744c995d4d9cc6c75400a48a5,recife,PE,1
+460d9300b914bb0b970e76ecf040fd8b,salvador,BA,1
+46b40b2b51306d8ea18aa1a98453e744,barra da estiva,BA,1
+46dc9c11291e0d72c0f9cf45ff603de3,goiania,GO,1
+46eea84161fc3fbb4040fd02b046a70c,altamira,PA,1
+47418fd47fb59f09a17556f288dee4b9,cafelandia,SP,1
+474850578cdbb716a9629a183d1276bb,belo horizonte,MG,1
+4786a892f7618a4855172f0fc43fd3f1,marilia,SP,1
+479cc370a1fdb7d10dfe46016182a1c5,cachoeira da prata,MG,1
+47bd939e378c0ae8734c7c4194f52cfd,belo horizonte,MG,1
+47e95eb8a293b1b3f17dba3ab2281d01,fortaleza,CE,1
+47f9bd96358d16da13b186867574642a,joao pessoa,PB,1
+48544e2a72d681a47b88eeb02b2c882e,sorocaba,SP,1
+485b849ef839f0f401da8bfdc7ac2781,curitiba,PR,1
+489937c943d790a39af5092fe2326d70,cambuci,RJ,1
+4a2519b6991378f6f2ce5ed22d308f03,montanha,ES,1
+4a5c915f7941f1511797a0ac65dc823f,santo andre,SP,1
+4acc0fb9699727463a16e94be5670204,seropedica,RJ,1
+4b6bcfb30dea0fb9f99c22b2269a2d47,pirapora,MG,1
+4badd97df3e4ad6d64508b5c25d4dca9,belem,PA,1
+4bb7d9f700ca1724ed6ec873680e4220,sao paulo,SP,1
+4bca9d65362f922b564902c98bd3aabb,mogi das cruzes,SP,1
+4c20cece8dea060501365d002b9e4c32,salvador,BA,1
+4ce20883725ceba8e7521b8948fe6627,itapecerica da serra,SP,1
+4d6d1b3e194b3fba5ea46c5526d783d8,cariacica,ES,1
+4e0e24ed6b791dca50eacced49d5e2d1,sao paulo,SP,1
+4e8cd1c9fa889e1cd9622b87615d5251,sao paulo,SP,1
+4eddd5c44479274893b2ae3c12b79b40,sao paulo,SP,1
+4f60b730f2ab0817b0a39f7315d2b400,sao paulo,SP,1
+505d2929aded558e9c4ea53ce960b700,ipueira,RN,1
+50696b4ed7740797be1b00a39330d3b2,betim,MG,1
+513dfbdcca52825854ee8f071a2f6cf0,salvador,BA,1
+517d85d28f91a6893561a65721b3fe0f,goiania,GO,1
+5192c897072033288df55bd01b0e5737,juiz de fora,MG,1
+525e7e49c5ae6b706730ebabf2b29968,rio de janeiro,RJ,1
+528b011eb7fab3d59c336cc7248eed3a,paracatu,MG,1
+5400394e71d0e31eff5a35aa40fb26ac,sao paulo,SP,1
+5436bb8561900f37ade0c9905f798ba7,jundiai,SP,1
+5478d9f5da865d11d32ac29f3a23ec46,vila velha,ES,1
+548c8c880671355a078b42dd9198405b,sao paulo,SP,1
+54aeac14df5ddad1e55f76c88d37d49f,sao paulo,SP,1
+54ff310c4932ed14b0ce31080dd5f4c3,santo antonio do jacinto,MG,1
+55488f8b90d7ef22a2ef74042a94685a,salvador,BA,1
+5558d8c7f7c3bcc6a75df959fd9f7857,rio de janeiro,RJ,1
+55a55b65ef7f279bf0e5846a645e5ba6,joao pessoa,PB,1
+55ce1aaa65b4081195ba9db510eb86cb,ourinhos,SP,1
+5616f75d22507069b5383854a1d8c414,belo horizonte,MG,1
+5675ed0d10724c31f70cb0a3bca7c1ed,franca,SP,1
+56bbcf30b470277b4241528cb33bab2a,angra dos reis,RJ,1
+573711db86c6c9e1318ab2854c63a295,belo horizonte,MG,1
+573835df26ec74b80cb57ac9a9d69022,campinas,SP,1
+57b833048b82a802b3580c1911594983,itapecerica da serra,SP,1
+5901ed80ca7329682efcf2de0b636d5f,rio de janeiro,RJ,1
+591936589c89da64f84b37da07fd21e9,sao goncalo,RJ,1
+593cb774409e5239a1946d1c88e0813d,maringa,PR,1
+5994d2b33880c3b026f1144c32947521,sao paulo,SP,1
+59aaf8a23bd819df3aba00cf40f97778,paraty,RJ,1
+5a3986f3a5162c6d34867fce3af19c9e,recife,PE,1
+5a5043f11b195195f1455a85de3faf96,taubate,SP,1
+5accfe1e65e8ded17c514e63f3499668,cuiaba,MT,1
+5b268337ffaa12b4d52e6e61bb579e4b,guarabira,PB,1
+5baa4a62a3a09db690d3f7ec80b78dbd,sao paulo,SP,1
+5c309a04ba98c8099726ca9297f40e13,goiania,GO,1
+5c418344883a1f8617cb5577648adb4a,sao jose de ribamar,MA,1
+5c481bed52b4f421f6d424d6fd0c3990,salvador,BA,1
+5c89979be936e2b8e12f245f1899836e,osasco,SP,1
+5cf4d8521b41d12abb8835cd05cefe1e,belem,PA,1
+5d2da9cc2b6e9a3091833386fccad629,campos dos goytacazes,RJ,1
+5d3a18969f72078fc333a2af19e8b6f0,atibaia,SP,1
+5d77cf4bfc8132075fc589f355875baa,campinas,SP,1
+5dd913ded60457cbc8d24a3b6b0eaa42,goiania,GO,1
+5e4ca0d8c7c19b45d5d6a1dfa776260e,santos,SP,1
+5ed5ff23e88328ba909334ac76a282f9,guarulhos,SP,1
+5f76da868a25e333850217df75857ad8,nilopolis,RJ,1
+5fe221ba973f287e6e225e2aab91fc20,teresina,PI,1
+604646306d7dd997cb030962126a05ff,sao paulo,SP,1
+6080a210886780ffc895bce6bd114e4d,porto alegre,RS,1
+60a342094fa78fd75a833e5b94db0235,varginha,MG,1
+618ab23cb329ac11c84bc092ddb4bf09,salvador,BA,1
+61a87d1f60bc64b533ae054d8291406a,belo horizonte,MG,1
+63ec4c57fcfdce705d77573e49e2068e,cotia,SP,1
+6472bdcbf7c12cef720eb284dbb68048,rio de janeiro,RJ,1
+64c52be5c041dc8e0e3f9bfa26f6ee12,rio de janeiro,RJ,1
+65acc8a15459519fe9efb12b5e74bf80,sao paulo,SP,1
+65ef1047a04dea7c4ac6c24cb960977e,sao paulo,SP,1
+664bec69be34f4c71e72ffc560680347,barra de sao joao,RJ,1
+66afa2376b0e4599e420694f53eae80a,araruama,RJ,1
+66f457f454f75af079e127189a13587b,resende,RJ,1
+673dcf90d05656ebc9f5aa4a9709f245,sao miguel do anta,MG,1
+67b5d15a0fe967c8e54f9a5d7909840b,sao jose do rio preto,SP,1
+67d6a4689d69970e70ea9a37ec01b17e,rio de janeiro,RJ,1
+6838cee3fa0334366859c3fb5867c834,rio de janeiro,RJ,1
+68acf3bb5e9e6929e6de64a0d88b7c25,recife,PE,1
+68b989ae809071cc660c7ac6beabf867,rio de janeiro,RJ,1
+698e1cf81d01a3d389d96145f7fa6df8,goiania,GO,1
+69fd65ad12b18d1642b4260210b0b61a,antonina,PR,1
+6a0af14dc28ddd8623d2cc08e51a1592,cariacica,ES,1
+6a42f881b0cf00358546a50ddef433f4,guarulhos,SP,1
+6a55f718c0b3331c801e3fcc31c0340d,rio de janeiro,RJ,1
+6a5fe249b0c13cc0eac377aa26824f7c,sao paulo,SP,1
+6a7703ab38254386fe574a7e13ca5bf5,sao paulo,SP,1
+6a81fb4e2dc07a9b711cd73142689ee7,sao paulo,SP,1
+6ac6902b78ed854e42f75c8e25234e8c,sao paulo,SP,1
+6b1b8ac47d627fb4e8570ddcdb036710,rio de janeiro,RJ,1
+6b752c08681548197c1639cbf872d65b,nazare paulista,SP,1
+6b999f361fb30b6274f1f63aa445b6bc,sao paulo,SP,1
+6bd78302ea029f16f0f8693533ee3853,balneario camboriu,SC,1
+6bfe7126e980a78dad3d22f225055fe9,rio grande,RS,1
+6c8972c9af5f8ec1612b9f2125ae7a6f,rio das ostras,RJ,1
+6cb6e79c738ce2ca25f0b7a655b214cc,sao gotardo,MG,1
+6d00d37733cf5dcb758f7e1b35829411,carandai,MG,1
+6d23acdd09a2f24815b1f5e61df344b1,vargem alegre,MG,1
+6e26bbeaa107ec34112c64e1ee31c0f5,rio de janeiro,RJ,1
+6e7502bf4286bd57745a24a55b87d60d,rio de janeiro,RJ,1
+6f4102ac174b0bf17f1495f81a6f27a3,florianopolis,SC,1
+6f63add2d68fc75bea67175fdb020f36,campinas,SP,1
+6fcc3c7c1227601b827b17ec3960b1c5,taboao da serra,SP,1
+705bf0c75ced06aaf48ce34aed0efe07,itaitinga,CE,1
+70a252703c9e9801d4f69aa10f583a41,monte carmelo,MG,1
+70d4c8dc887b11ce64d668a2b37c2678,rio de janeiro,RJ,1
+71048f40f553973d48d6fe35d01a3afb,belem,PA,1
+714abd2014c63ef790590ab1e170798a,rio de janeiro,RJ,1
+71ba8ba1fca338623659e60a7a364d0e,itaborai,RJ,1
+71d5b68149301ba41f0a5445f990e742,vila velha,ES,1
+71f6e6e2d7ebe8069e4ad85c083dbb59,mogi das cruzes,SP,1
+725e7189b1c60964a244d43ef0b83d29,sao jose do rio preto,SP,1
+727cb6c3deda85bd0414830fbaf64c06,rio de janeiro,RJ,1
+75121506063adddee8e48c1b51e07ef4,tucurui,PA,1
+751eb00ecd77b6270af7f63acd3dd42a,niteroi,RJ,1
+75267111874487911dc95879b80d5248,vitoria,ES,1
+753fd2847cd950be551bee66c494d8f1,linhares,ES,1
+75942caf92089f790efd9d029e40716c,maua,SP,1
+75b1b1b5afa391cd48c2612a2cef5500,sao paulo,SP,1
+7683033367a9aabafdf017fa9c393af5,arraial do cabo,RJ,1
+76b68868977a23d21cb2ac2c668898ca,jundiai,SP,1
+77061c74d933a29cb6af62f71ad29a7f,sao paulo,SP,1
+785007e97151c24593dc94a666ac2cdd,tupi paulista,SP,1
+78acd50d033f80538ef65fb5c5bb07ce,ipiau,BA,1
+78e1fdf5955b14b03809a8a8accec102,feliz,RS,1
+78f244c2ca9bc50af8437bb3e3e40679,rio de janeiro,RJ,1
+793023a2f25ef26e2f3a5c277e416ea8,sao paulo,SP,1
+793ad164c5cac4140df0c539467cfca9,pouso alegre,MG,1
+7973bfc0e9bc8409635d98f07a6e5901,ubatuba,SP,1
+79a7807093e30526f4087b6f11eded81,sao roque,SP,1
+79f2ca53ceab5f50327effb3f4c25a5b,itaborai,RJ,1
+79ff5d9ba6dc750760a809b0a84d3397,macae,RJ,1
+7a4a7d265bdbc9597f541307cd041df2,ribeirao preto,SP,1
+7a8c0eea366a2fa7ad23483974224524,salvador,BA,1
+7b226620b3a1c846ac88e2268185806c,sao paulo,SP,1
+7b2c86d7b41a5d6f28cf8396b7809380,fernando prestes,SP,1
+7b4e4dddd597cb10c8dff14b2d72c1fd,lauro de freitas,BA,1
+7bfb4300feb2a2ad6bcfba76fca42493,rio de janeiro,RJ,1
+7d3f05a59e12f40b983acdf318638b4a,curitiba,PR,1
+7db0e861eaf42d32a0d33b31cceed567,rio claro,SP,1
+7df02dba351998a9a24edc56d9c35557,serro,MG,1
+7e1681f9bb31800364869a2cdbe289db,rio de janeiro,RJ,1
+7e6009894a640a33f5357552877bcabb,acarau,CE,1
+7ea4287d46aa89fa09420147733356ab,sao paulo,SP,1
+7ed352d323845dec6500b903ad773570,sao paulo,SP,1
+7f35d55f87220867c7552d2ec257afef,vitoria,ES,1
+7f3a72e8f988c6e735ba118d54f47458,sao paulo,SP,1
+7f8cf52e29c6f2751400e4835c09d204,itaquaquecetuba,SP,1
+7fd285935cfdb9f4cc8a97c8ff598c49,rio de janeiro,RJ,1
+804099e1ffeda3c487d531fbb3e65430,vitoria,ES,1
+81392bc3fcef510028c3d42423f730d4,barbacena,MG,1
+81969213c0db697f2a6da4a4eaad1bf9,jacarei,SP,1
+820e78bf5449cb1bafbc56095ceb77a7,parapua,SP,1
+82689e662b9ee3779b197585f113a6ee,salvador,BA,1
+829d6e7a43080e1e26d649f475b9288b,vitoria de santo antao,PE,1
+83aa61a6db9f7c9576775165a5781f64,ananindeua,PA,1
+8418b8ecfc9702b5eacddc5e75a4dcca,itanhandu,MG,1
+8447fb0ee2ab6850b3816682b498e25d,guarapari,ES,1
+8511875de3e248309e07eec75684b142,lorena,SP,1
+8582e99b42ea335c76a514143eac3bd6,taboao da serra,SP,1
+864adb6f60fff0c2a11613045507d350,brasilia,DF,1
+86a2b7754f964102510d42ab30898f63,campinas,SP,1
+871ca3b66113e2831103e55c820e3472,sao paulo,SP,1
+87791a6a620fc43afecf8567fe8365e8,brasilia,DF,1
+87a9e1b0c91f8e66fdfe708a5a40942a,fortaleza,CE,1
+87dff19086a1aa321cf06195ab40631c,rio de janeiro,RJ,1
+87f1dc7fce7a8e113fc85b115ab30615,sao paulo,SP,1
+87fcf527091245e44cd837c06fe0e0ce,catanduva,SP,1
+88a830a14a479075c655c2f9d3ba3934,manhuacu,MG,1
+88d0877c2046d969de1a1bd6eab300ec,sao pedro da aldeia,RJ,1
+88eea50932a35ff33cdbe87b8e1fdf25,goiania,GO,1
+8930b5479cc98921206e7f37545c55ad,franca,SP,1
+894ee9f563c990def84f3aeb0d85fdb0,marica,RJ,1
+89631ddb66cd1a9e4230b70178c37e2d,sao paulo,SP,1
+89a1e0a84aba551138fef6fcf098964b,salvador,BA,1
+89d8c064335c10779cab829ff42d5276,itaquaquecetuba,SP,1
+8b9ee57383e4edd6ecc5731a65a69978,campinas,SP,1
+8bba5d98eef0fba5bc4118a9e3b0cd89,morro do chapeu,BA,1
+8bfc0e49e20da0645b97e16c723de07c,recife,PE,1
+8d21e972ab73ea7e9fe312188243090f,sao paulo,SP,1
+8d2fb66164a84b76626513d628bee2da,rio de janeiro,RJ,1
+8d31197a7e5c636f67927bbf30bfc3a9,sao paulo,SP,1
+8d4520af6ceffec673222cd310edffe3,sao paulo,SP,1
+8d97108dee54bbc1cb34abd9a180df3b,natal,RN,1
+8dc4412f2ddf5ffee6cf50e6278b37fd,sao paulo,SP,1
+8e21ccb671f36955f54a7819290c302f,presidente prudente,SP,1
+8e421a47ae23c0009e56badc447abf74,sao paulo,SP,1
+8e47db59c9d5254ee858ffa0f9f4490b,hortolandia,SP,1
+902fb348888b2dacff1a11f720c66354,mairipora,SP,1
+9049685052da8ea435727689c67b81c9,sao paulo,SP,1
+90543c70cb41b87112bb0359ed6d16ac,sao paulo,SP,1
+906b805c71fc0686d4504b9be35e4ac9,sao jose dos campos,SP,1
+90b68b6163beccc6f471d64de5258367,nova friburgo,RJ,1
+90ec0facddad1491f0d57c7ae73bf427,boa esperanca do sul,SP,1
+911e22d1023e50bd7e42d9096d5c60bf,sao paulo,SP,1
+92008831e042eac287a844fb6c4ec267,belford roxo,RJ,1
+929a9d4c1dbded2d30d3f04cd0569cbb,sao paulo,SP,1
+92b5ede4ff23756b5402ab835e70c887,porto franco,MA,1
+92c32758ea322ec1c3cdac4c48cd84a4,rio de janeiro,RJ,1
+932fdea469902e1012e36c4510356e66,fortaleza,CE,1
+93a88de83f293c637d8b8a366a22b9f1,lucas do rio verde,MT,1
+93c517728e7290d5e444fd1819afbb17,salvador,BA,1
+93db4146aa0999155170b4b7b9ac749d,rio de janeiro,RJ,1
+93e3888093274e8abcf2b46c370fb3d5,osasco,SP,1
+94de5f7537d6020a50a292445530837e,rio de janeiro,RJ,1
+959516ad250b4c7978d15055cb9789e3,macapa,AP,1
+959dc8ab795a2d3738f8a16e36411b48,sao paulo,SP,1
+96230c6da5f5896bb28ee028624c1188,rio das flores,RJ,1
+9638a1c15270c287a78d0601ef262963,pelotas,RS,1
+97c0d90b4d37062c75b5f836ce3ab957,barreiras,BA,1
+9832ff65bf1a5ab9ad1c6ca07fff62df,sao paulo,SP,1
+9863935cf8e2941be3768e057c5ffe7d,guaruja,SP,1
+98c9cab8294ee99442c0419a45637f03,natal,RN,1
+98d82fd3e5e584fb89d85e1a65edf10a,ararangua,SC,1
+9914b30abbc4f22432cd5d3d9ba03d18,sao luis,MA,1
+99ba422ba6f1b9f7cafaf4880652d9ab,sao paulo,SP,1
+99eb07ae933cee8b3f53b7a7d2d6facb,nova iguacu,RJ,1
+99f65d955af6d004fd209d826c6b2985,rio de janeiro,RJ,1
+9a7b38b233981ed1c50933addaa34a08,arrozal,RJ,1
+9a7d84a4238838d9573057c632139951,belo horizonte,MG,1
+9acdbfe69422cba27ed820c7bf532b94,bento goncalves,RS,1
+9b2e057bf9be18bc0961bf6ee2f8dba4,sao goncalo,RJ,1
+9b352d0736779ff0e21fcbd59a7141b3,rio de janeiro,RJ,1
+9b56f71b7265dab539b7a927726d0869,mesquita,RJ,1
+9bff67cbd491a775eb1e262b778da4e6,sao paulo,SP,1
+9c0e3b85d08c322f8cd16873942b0dea,timoteo,MG,1
+9c91dbf3b2ebe1ede794274890dedc6a,sao goncalo,RJ,1
+9c96aceebc6283e7e700993256b62609,sao luis,MA,1
+9ce860d323a8e661b32d0a4fc4295ef9,nova iguacu,RJ,1
+9d2e1aaac510c062d014a089141916f1,rio de janeiro,RJ,1
+9d4cfdc489d009fc9133abf658b6f1a1,betim,MG,1
+9e94170c1a57f87d6d6ff89df634fef9,abreu e lima,PE,1
+9eb01074fe5016894cc56c59b75481e8,osasco,SP,1
+9ee52cce6e29ded06c7e6e1d65b238e9,rio de janeiro,RJ,1
+9f5416f562940d76100d4e950b05cfa7,santos,SP,1
+9f872ec70ea057ea42d0bc6481e47e53,brasilia,DF,1
+a08b7a139f50986a7f6c70589d16aced,pouso alegre,MG,1
+a0b7dc1fa38cb0c12f893dddc975cd2b,governador valadares,MG,1
+a0e80c84daeaa68dad3e9c3261c7faeb,guarulhos,SP,1
+a1536ec97fe9a328697c20c5c1581d69,carapicuiba,SP,1
+a16b5d5045e926d166f41c02688cf322,machacalis,MG,1
+a1aad80f12918aa399ec076ed078e5d9,cicero dantas,BA,1
+a1b01fabc8021bbbcaf914595e62cc10,florianopolis,SC,1
+a1b0f3b16eb08b3460b2847bb90aa7b2,rio de janeiro,RJ,1
+a1c537c2f5231abb4729ee7c83c4bbba,sao paulo,SP,1
+a1e8031f1de34884726a7f690823f1c6,sao paulo,SP,1
+a286f8051a4e213c92f5491e48f0dfec,rio de janeiro,RJ,1
+a3426aff45cffe0b262ee20082f79a3c,sao paulo,SP,1
+a3a53af62bbe94c89dd9f99b63283e6b,belo horizonte,MG,1
+a40096fc0a3862e9e12bc55b5f8e6ab2,rio de janeiro,RJ,1
+a4172aef21cc145ea85226ecb9d12bb8,santa rita de caldas,MG,1
+a4256a04a7078f478e598467d9727225,rio de janeiro,RJ,1
+a46128718ea42a2259e0410b9f94b611,sao paulo,SP,1
+a4aaf2c80e3c5ffb8209fe5419e9c640,salvador,BA,1
+a4bb1dac970c04947997ea1abfd3698d,sao bernardo do campo,SP,1
+a4ed966db569e1aff3dfc1f84d60b1da,guarulhos,SP,1
+a5014689947ec9b1542a0ea854335ae4,itaquaquecetuba,SP,1
+a5383a6d51465659e9153a2a6045e3b1,mogi das cruzes,SP,1
+a571a2a1134b8ec2b756a6907dbdb8dc,rio de janeiro,RJ,1
+a5ef603007d4cbe6d648f289e29811c5,rio de janeiro,RJ,1
+a611c80155435e6a86012d159d9e5007,brasilia,DF,1
+a696d003f95de9cdb90ac03f9474d8dd,rio de janeiro,RJ,1
+a69a172b9d0fab18b0cb9d2468cc347e,palhoca,SC,1
+a70d0b4c01d9f68aed421d0366b71e72,cabo frio,RJ,1
+a7b4c690609bea24107020ae85cc5aed,taboao da serra,SP,1
+a80befbb85d4feb9c6c3bcd0d1c4904a,maringa,PR,1
+a8a0769a8de810175613946a83f096fa,biguacu,SC,1
+a8a6a983a79ea83ce762f18712d9c058,itaguai,RJ,1
+a8d00c80c59d19a1def1e5788796e274,florianopolis,SC,1
+a9323cc317a17670643a86caf9ec74a3,belo horizonte,MG,1
+a93a1c70bbdda31e28bd21e21d6901a5,guarulhos,SP,1
+a9763ff2a5c1b184d76bd5865435703e,sao paulo,SP,1
+a9fa9a5b7dd54d11fd541b60aab448c8,rio de janeiro,RJ,1
+aa6ea6f8307ee33b985192329cd8c79c,fortaleza,CE,1
+ab3b960f9a1992fa9f5bc053331502f4,jaguariaiva,PR,1
+abb86f8755d3600bb1ffbd8ba0b5d6b1,rio de janeiro,RJ,1
+ac44a47b51f4d068ffa2ec84343324bf,sao tiago,MG,1
+ae846348b4c9821d7754c3b4d7d813f2,ouro preto,MG,1
+aec6a5f20084a1d401580ea6a6f5df3e,guapore,RS,1
+af04ef55309dcf19b27d88d1165fb796,pelotas,RS,1
+af2f12255a745e11eb31bdd9c971ee65,paulinia,SP,1
+af61757ecb4ca65eeb3302a1b1cd00e4,sao paulo,SP,1
+af65b6eb3336048acc95ef62a4ac94c3,ibia,MG,1
+afbe9434938af234d7169a2afd77dfdb,duque de caxias,RJ,1
+b071c84fd7416703e235386f5cdca35f,teresina,PI,1
+b09257f852576c16927fc8652f16769e,cascavel,PR,1
+b0a80f18a9efe22e2eb45a67db168ef9,marica,RJ,1
+b0e93753965bc6328ed8d25ac7cc9661,campinas,SP,1
+b13477f516ec1009a821d33dc26083a2,santa barbara d'oeste,SP,1
+b1b092a083c48b7fad686b8303e8ccc2,olinda,PE,1
+b1b56f74e53ff5151ef2d1b4a31996f1,goianesia,GO,1
+b2830cdace9a7b48c770d307caa2a222,rio de janeiro,RJ,1
+b2b9d8df6bf7845fd234b7ebabdff6c3,sao jose do rio preto,SP,1
+b31e37349201c9fe959cf4d69aedf167,camacari,BA,1
+b35dd02a8fb5287993b96bee8a8e4238,sao goncalo,RJ,1
+b36c862b336a3ab664d455968efb538a,campinas,SP,1
+b36e99aa28fa8a66d98742c741d653e9,salvador,BA,1
+b49a7ef4e45b253277dc08e8b08e47b1,santo andre,SP,1
+b4c043504d96f3ec89b0d7b8f4b94945,sao goncalo do sapucai,MG,1
+b4c2362f3f392da944f40e99b04b004a,igaci,AL,1
+b52378d2bae15325d2dffddb403ff3e3,sorocaba,SP,1
+b5841660cdccf5c0dde07b5f1728777f,palhoca,SC,1
+b5b17698671a4c3822309b13d4f16f9e,sao paulo,SP,1
+b5e851d6762e33a0e26dcfce343cbf61,sao paulo,SP,1
+b60c8404de6587cab091a3fd0079f14c,cachoeirinha,RS,1
+b661be1d82ad64713e21d7505f008028,belo horizonte,MG,1
+b6cfde2ddb98b728671ecc0a9893f5d8,ipojuca,PE,1
+b70c0a77f8b1f15ea1ba0ad002181ee6,rio grande,RS,1
+b7434dbb955c7035be1c0e15ee5ce548,betim,MG,1
+b78a72234fa5b7c1f5b16c5256616a8e,belford roxo,RJ,1
+b8649db3230d11e3747b83a461aabb62,rio de janeiro,RJ,1
+b8b0cd7a9c4820526966e6ad5dfa726a,brasilia,DF,1
+ba0648036da25dc217dcc634c436b614,palmas,TO,1
+baefaec72794d54a0aeaf7bb6203704b,santa barbara d'oeste,SP,1
+bb8a37225e0279ac8a274c9765617eaf,goiania,GO,1
+bc5718735b2760e5b8d3b881e2dc1aa7,sao jose dos pinhais,PR,1
+bc67be6e72092614068c8e3421832f54,diadema,SP,1
+bcc058e7668566225dda3a5c4c9ed514,sao paulo,SP,1
+bd91d32da39e118c89f20b3229318d57,macae,RJ,1
+bda1747d3e3fe7c62b5ed018dbd81679,rio de janeiro,RJ,1
+be1144bfbbaa4e1957603da3d9555eb7,marituba,PA,1
+be702ead111ea16e09aba67f992c46c6,salvador,BA,1
+bef3a704acb66b0a1d9bf1761e311cd6,juiz de fora,MG,1
+bf07069bc4c6554e5ca938d5692348a9,vacaria,RS,1
+bf582deaa74aed9e0918f2aecd8fa959,candeias,BA,1
+bfa3303d9ff1a7668d49cff0f44ceaeb,sao paulo,SP,1
+c002670fb7fc29bb3b0193947eac4245,marica,RJ,1
+c00ef8b66504c811ecd2efe7643840b8,braganca paulista,SP,1
+c0be0cb64640de5fe50b0b238339db96,embu das artes,SP,1
+c0d3fe5df1e0d9f039d407115d15b0a0,primavera,SP,1
+c18f1eb84239d11f1baf95bcdfcb2d46,sao paulo,SP,1
+c1a8afe133e1c2244ae94440f07d4719,uberlandia,MG,1
+c1bd5a764a8e8e6a97b12651683d2deb,duque de caxias,RJ,1
+c2381f1b95054dc25eb7e2da7c50fa52,niteroi,RJ,1
+c27bbe2a99a8bd195f7b2de43a8d5148,franco da rocha,SP,1
+c2c9cc435d2b82bf64a04cf3dc5a0a12,barreiros,PE,1
+c2d9349c52e333e04f6bff0fcc217b8e,rio de janeiro,RJ,1
+c2dfc6e0c186490c85de642d331b97c6,sideropolis,SC,1
+c31b42ebb5287fc93a2be91163464674,sao paulo,SP,1
+c32b20d9385cb48398ec96ff8c75357d,sao goncalo,RJ,1
+c35e7b51ee400dae22ac30fa267b588e,teresina,PI,1
+c36010361f43c8a8763c8751f7cda176,itajai,SC,1
+c3793040f54f0f511e5bcaa8937d0b0a,sorocaba,SP,1
+c47ac8bddba8f729e6bc6279638bbc68,feira de santana,BA,1
+c4885a20001538b8c0b0a0fab5ba03f3,ibira,SP,1
+c535e55a7dfd8fc81dbfcafb89695c14,sao raimundo nonato,PI,1
+c54e1db0fa37cbdd8a3f3ba9d5463520,maceio,AL,1
+c5625fa8d6771a8ce6c260494197b5d1,rio de janeiro,RJ,1
+c56d066e503008b8d0bf4204857c588d,santa maria,RS,1
+c5fd9718cb1791bbdb9899214055f991,florianopolis,SC,1
+c626f14a28a53ddbf8f9dab20c4fbb63,campina grande,PB,1
+c63c94b72b61e89c7aa5721bce71fd95,jaboatao dos guararapes,PE,1
+c692237770f0c342dca69511fa3f08b8,rio de janeiro,RJ,1
+c73d2b2188ef66c3afa2b60f5a4f91c9,sao goncalo,RJ,1
+c74601008d7ec21da3155119b8ad7382,imbituba,SC,1
+c74ade29234298fa370a3c6bc103edbc,montes claros,MG,1
+c761a43958726b21bb6040ce91c88fa7,governador valadares,MG,1
+c78b6d4c0c99caf612bb447fddf89488,sao paulo,SP,1
+c7e17ebd4cb3cc7f6c6aa7533ec491cd,rio de janeiro,RJ,1
+c7e83a403074e359afa5db98860355e1,campinas,SP,1
+c8358f5d55596a47028309a991b7d9a0,sao bernardo do campo,SP,1
+c8592d5ae5bde92205a4eedb41d9455e,ponte nova,MG,1
+c8876febf8f150b150147d56df103193,pauliceia,SP,1
+c8d59d5edb075226a3266b61fdab3925,sao paulo,SP,1
+c8fb284ae00d32a177121df1a57d88fa,sao paulo,SP,1
+c933837ede8ff47cbe52b66402570389,mogi-guacu,SP,1
+c957db54afab38146b7a7db9eef8c690,sao paulo,SP,1
+c98fcf1459bc9da1fa720de0d1241def,curitiba,PR,1
+c9aa0996870732db5ac17997ef1a8330,paranapanema,SP,1
+c9e65162671f920f88e4f689366b62fc,araruama,RJ,1
+c9e88dde299927079d22c21f72ba6e3d,ananindeua,PA,1
+cacdc7392d5058cca242374dadf53068,carapicuiba,SP,1
+cba40a05c6e2b552c1ae5db5fa5e9c86,sao paulo,SP,1
+cc7e6b37d88a3469c01483f43b6ff947,guarulhos,SP,1
+ccc3e3aa5b39011a6b206229fb9b4383,niteroi,RJ,1
+cde8c164df9ebe2834ef7581c8e2bcfe,sao paulo,SP,1
+ce0640b5ebf6dd6badf3f245d2cd60d0,salvador,BA,1
+ce0c4fe9aa793de8e8c27c882c73ce14,nova serrana,MG,1
+ce1fd4ae53af3460683ee1e6dff3e028,goiania,GO,1
+ce49c76f0ff0ef8e18c90de576551b53,sao paulo,SP,1
+d01945e39c3efab4cb031657ef8f2766,juiz de fora,MG,1
+d06f106a141c540ca3b3cc0a3a8bba39,sao paulo,SP,1
+d0a9a3f189558a63c0c7aefbbe13e402,nilopolis,RJ,1
+d0b4ee79dc81cd4f443318da09e9ac7a,franco da rocha,SP,1
+d11531b2e9cf9ac4b0cf67c62e81a811,antonina,PR,1
+d12f0a2b169c77088b0cbad420f466b5,macae,RJ,1
+d1b5bb227be6fc50af8cdd4d73770237,itapira,SP,1
+d1d3fd01ec409babb65d01e3d41a554b,rio de janeiro,RJ,1
+d22f09f605ea683212b07c0c6ef42675,campo limpo paulista,SP,1
+d25711e6f3996d2b04ddaa8fb0f57b08,campinas,SP,1
+d291f3a15290c4c1edb70dc04fa8f35c,rio de janeiro,RJ,1
+d29d20c2b98be8a4cdfb197a5e0a391d,bom retiro do sul,RS,1
+d2f446ea35ec6fe09959e8f858962b37,lauro de freitas,BA,1
+d31caf529fab5a8d7c4802f8ba77662f,santana de parnaiba,SP,1
+d31f65299eed1fb5102b37943288616c,lauro de freitas,BA,1
+d33c361fea25d803a6f5a386ab39da0f,sao paulo,SP,1
+d385749f873ff5c52034d332f4f2618a,cabo frio,RJ,1
+d3f537919bf27b4cf6157616b00a0ba4,guarulhos,SP,1
+d44c19aefc1789bd4aa346b92b851c0d,campos dos goytacazes,RJ,1
+d4b356ab08407f5d51f04f13071b43cd,curitiba,PR,1
+d4b57ec91daca087ba9b388cf42c205b,juiz de fora,MG,1
+d54fd2964149aef739006faeaddb12ad,madre de deus,BA,1
+d5abc2b56863ca7eddbeef26361b015e,queimados,RJ,1
+d6b45f0072a17a85ffbeb9db88aae570,salvador,BA,1
+d6d8339509a0cc78756ef99d44a0a805,sao paulo,SP,1
+d780d06a532da7d8d0435cd348e591fe,araucaria,PR,1
+d78abbfd36d8941bce9d71a8256190c3,sao jose do rio preto,SP,1
+d7dcb6a86716cae0bae52007bd8b7822,rio de janeiro,RJ,1
+d8748691ef75ce7aec171f86ce13c4c5,belo horizonte,MG,1
+d8ced4cd1ff2795a11925d0abd30e4c6,cerqueira cesar,SP,1
+d8dc3e83600173cd56277eeebfa83b05,nilopolis,RJ,1
+d9456ef6d4231fb2637e490212b3e32f,sorocaba,SP,1
+d9b6d5883e041e520c9bd227f71e3a09,rio de janeiro,RJ,1
+da185a0802cf90b8bc8b687122a57491,sao paulo,SP,1
+da426c858710d96b143677a1859a71f3,sao jose de uba,RJ,1
+dadbd996f437b5230f82ad00de17a4da,rio de janeiro,RJ,1
+db424097d7f1a7bd8ea20afa765f0e05,goiania,GO,1
+db5b5f882178662b38134fb75c2e22ec,porto alegre,RS,1
+db6232ea09754a4b150da1dafb82fe45,sao joao de meriti,RJ,1
+db8b0735297a8a3535ff6dd8262a5de7,aracatuba,SP,1
+dbe0a60cd92b806e30b1150cbf9e92e1,ivaipora,PR,1
+dc0654eb4b744b2c238dced422fe1d54,sao paulo,SP,1
+dc1b1c4c02997d9302e4b3084515f0ec,sao paulo,SP,1
+dd68d984b89da70582f4930a5363629b,rio de janeiro,RJ,1
+dd91344e5f6a900e1c58c038d6471007,rio de janeiro,RJ,1
+de0e2e925708dfa3473cd5851e8e3f77,braganca paulista,SP,1
+de347ebb49fcfbc533d0a62353a9f876,goiania,GO,1
+ded27622921b68897221d5620b773b4f,sao paulo,SP,1
+df1602d39699064d0cec2791acb53bb9,sao jose,SC,1
+df569c11f683341b1700e5fb24b76416,sao paulo,SP,1
+dfe0f45b0b8cf0ce9c4cfb41c0808240,sao paulo,SP,1
+e06c6e8044a306c2d1eac42777b8c626,sao paulo,SP,1
+e075305a11bf4cc09e8395bd97266a1e,araxa,MG,1
+e0bd0e2b4849ac8c2588c8a72f2eeb84,rio de janeiro,RJ,1
+e0ec68a8b0e7ef75d72bc0dc54aba121,maceio,AL,1
+e13c03e7d1790e68bd486fe323b0a0ce,cariacica,ES,1
+e15ddc17ac4c09c9fc57687dcd40eec3,sao felix do xingu,PA,1
+e1732494718515cb158a244847c8b9dc,rio de janeiro,RJ,1
+e2687b9cea81324d42a8b25b7fe267d2,sao sebastiao do paraiso,MG,1
+e2a591bbf69802b67f67052b93a0f8b1,sao luis,MA,1
+e3331f5797eca6e036d61f9d35c54255,araruama,RJ,1
+e3dbb640e974b2bf603d16d3a7c72306,serra,ES,1
+e3feffb41a633b6f649b9cd7762f21d9,nova venecia,ES,1
+e4326d8c6d585d237b12bced2443c73a,curitiba,PR,1
+e52279bbd9247afb8025aed07c6d57b8,belo horizonte,MG,1
+e53ee665af11f91bd6cb468279984cbe,videira,SC,1
+e572dadb73dc5c4f03ab1f2d7cdb6c63,niteroi,RJ,1
+e5aef4b8a3dbe19889e7bce52e8f0bc2,sao goncalo,RJ,1
+e6598b200124ba3d069678bd3b569475,recife,PE,1
+e6925d3e39cebd0f699008b248e58361,jundiai,SP,1
+e6b73803937de4962f3668d7dbe6b0b3,maracanau,CE,1
+e6e5fa3fb733ae81af75780250520907,taubate,SP,1
+e724a8be5b7ecea71e80b27541edf7d1,rio de janeiro,RJ,1
+e742cc1fa9947cbc217a8bc7327d68f9,nazare paulista,SP,1
+e764320fcdd6abaf4e20e88f024610f5,patos de minas,MG,1
+e78dbce12ce0dcc3c8887df21955ca72,brasilia,DF,1
+e797417d02ed60178f1f955aa1921ffe,belo horizonte,MG,1
+e8663abca66edfe7b18d03a921637578,niteroi,RJ,1
+e8f7da1a60ca6bef3eb0ce1485813b88,salvador,BA,1
+e9e423370434bd71d4094718e7cecf8e,salvador,BA,1
+ea870f4fdfd85ac98ab775b76efe3143,rio de janeiro,RJ,1
+ea8a37a119980ee4681e28145b39bb3b,osasco,SP,1
+eadf1312ed1a9e639469496bad6ad8f5,salvador,BA,1
+eafcc217a303790a22debf6497aee0f4,rio de janeiro,RJ,1
+eb461101e27e9b833fda1a2e0fb6a1d6,campinas,SP,1
+eb9c037ec1ac4e30473bd568c0641556,itapetininga,SP,1
+ec103b892f579de25189dda196a4c5b3,betim,MG,1
+ec326c994a402002a6d5c32f71a706af,rio de janeiro,RJ,1
+ec85abbbac44c1bb668a04903d033b6d,porto alegre,RS,1
+ecef38d75a3dc4093d10bfe4907db4e9,forquilhinha,SC,1
+ecf38f5463ae0ba454bba9658371bc3d,campinas,SP,1
+ee9fa38c643909a071e36c85d3cd23e7,sao paulo,SP,1
+eef2760c32898a159a068d9acac740cd,belo horizonte,MG,1
+eef70e28876f73d3076a39e54b764c8a,manaus,AM,1
+ef3b6ab8a1704ead096adbcdee78284b,sorocaba,SP,1
+ef7200d5b0b899369c77c7407ec5502e,rio de janeiro,RJ,1
+efe16d03fdc353d0db5d548a5e6b20a5,maringa,PR,1
+f08dd31e4b7d59c4a80c1eba48355547,rio de janeiro,RJ,1
+f0c1f570464c5f47cccffa529be6fa29,ibiuna,SP,1
+f0c28b2f7f6d5edd4ee5537aacbac351,joao pessoa,PB,1
+f0e05d7d6a629ce2768fc7d923ee70b2,tanabi,SP,1
+f0f25e4076f56c818856f368f7928ae7,conceicao do coite,BA,1
+f101e68be4f75243e13526bbe704a07c,santos,SP,1
+f145d50379275ab9931636f83b0102eb,salvador,BA,1
+f1774eda1fa1bf4bb45e4d4860cce40f,porto alegre,RS,1
+f18ec31429e70dbb4c4233e491408641,porto alegre,RS,1
+f1fc417df2a4659d51e20a0f885c4da6,rio de janeiro,RJ,1
+f20ad83894ecbd87fc62070bd336761c,rio de janeiro,RJ,1
+f2338b63241a7ff941080e0d5e4b4b80,mesquita,RJ,1
+f298f68a669e670cbd0c7e618a197b65,curitiba,PR,1
+f2e6b49d4c29d9ea50b3551892f2cd36,gravata,PE,1
+f329e0e1d8897ffa466a836ed216a23b,sao paulo,SP,1
+f332a49c77b030113776d18cdea02dc0,salvador,BA,1
+f332c1d5685eec43975bb006731adcc4,ribeirao preto,SP,1
+f3d8599810560b7c7180840ace7c9342,resende,RJ,1
+f4aa6200cc73de4d2eec1ff37a131a18,salvador,BA,1
+f4e2777dc43e32fcc2bfeb443dd5d917,juiz de fora,MG,1
+f50f0b4b20ffc750f14579e235e24700,barra mansa,RJ,1
+f51fe5ffdf8591e3e2e2cd39d28b5829,araruama,RJ,1
+f566ca9f0a7d96f2700d864c766fc148,itabira,MG,1
+f5c2abaea3685b82e83fe7f039ca5b99,florianopolis,SC,1
+f64161aef1b7a0047600a646237be57c,belo horizonte,MG,1
+f6aaac5f5b7ab52ab49bdd22d0225a0a,araraquara,SP,1
+f6f380d65a3df4a73ca15cd8ecc08d2e,timoteo,MG,1
+f70768855ce04962155d6c190ee17943,sao paulo,SP,1
+f70de0640893e83aa2ec87246ebfcec1,sao paulo,SP,1
+f74a075d2c4f68917c7d568df06b1e90,salvador,BA,1
+f7a32a6622af38e4e693a2805551cb35,mogi das cruzes,SP,1
+f8af7fabb3e9e70beee01db243cd3eaa,joao pessoa,PB,1
+f9485fa5e9d3f9e2260c90df2eceb058,belo horizonte,MG,1
+f95de29d9e810e69f55626ff1bbd4d60,rio de janeiro,RJ,1
+f96903a2c83e6f2cf099643977f61ed2,santo antonio do amparo,MG,1
+fa1d2b263e93bd4561c0be5be2123628,rio de janeiro,RJ,1
+faf2a3b90af9ad490765850cd0d23880,sao paulo,SP,1
+fb70306f11800c44e016ca981ce4c64e,ipatinga,MG,1
+fb98fdc5f7cbfd7fc0e0553becb1e413,brasilia,DF,1
+fba137b4e135ca6bbcaf90576ed1fb65,santana da vargem,MG,1
+fbba76465bd26dd27b80f546d7d4c561,sao paulo,SP,1
+fc0a9229ea43fea6c9f9d79c06761a1e,hortolandia,SP,1
+fc648355528e6e9bdd813a261820ff48,vitoria,ES,1
+fd2aefc53a072c7da8e94cf9d9c9b5a2,brasilia,DF,1
+fe52f0362c9ee4bfb27321db7c506d81,rio de janeiro,RJ,1
+fef24cae622bc6b78be98b4802a421ea,brusque,SC,1
+ff905cb313cb121a840dafe5a7a9170f,betim,MG,1
+ffb3cbd5e1e507679e2db84c515410a5,sao paulo,SP,1
+ffca77d46c6d7d815549a5e4482dba2f,sao paulo,SP,1
+ffe0c10afc687bcf34a0451f2b87dd9b,sao paulo,SP,1
+ffe6305176b9431a3eda3cf8904d7eb7,suzano,SP,1
